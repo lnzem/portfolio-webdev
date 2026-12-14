@@ -2,7 +2,7 @@
 
 Portfolio website built with HTML and Tailwind CSS.
 
-## 🚀 How to Deploy to Vercel
+## (ง'̀-'́)ง How to Deploy to Vercel
 
 ### Option 1: Direct GitHub Push (Recommended)
 1. Initialize a git repository in this folder:
@@ -36,7 +36,7 @@ Portfolio website built with HTML and Tailwind CSS.
 
 ---
 
-## 📁 Project Structure
+## (・∀・) Project Structure
 
 ```text
 ├── index.html                       # Main portfolio markup & logic

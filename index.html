@@ -1,688 +1,530 @@
 <!DOCTYPE html>
-<html lang="en" class="dark scroll-smooth">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Lanze Matthew C. Jallorina | Portfolio</title>
-  <meta name="description" content="Portfolio of Lanze Matthew C. Jallorina — Highly Technical Student Assistant at PUP, BSIT Student, and Systems & Automation Developer based in Manila, PH." />
+  <meta name="description" content="Portfolio of Lanze Matthew C. Jallorina — BSIT Student at PUP, Systems & Automation Developer." />
   <meta name="author" content="Lanze Matthew C. Jallorina" />
-
-  <!-- Open Graph / Meta -->
-  <meta property="og:title" content="Lanze Matthew C. Jallorina | Portfolio" />
-  <meta property="og:description" content="Simplicity is the hardest part. Information Systems Development, Artificial Intelligence & UI/UX." />
-  <meta property="og:type" content="website" />
-  <meta property="og:image" content="picture.jpg" />
-
-  <!-- Google Fonts: Inter & JetBrains Mono -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          colors: {
-            brand: {
-              50: '#faf5ff',
-              100: '#f3e8ff',
-              200: '#e9d5ff',
-              300: '#d8b4fe',
-              400: '#c084fc',
-              500: '#a855f7',
-              600: '#9333ea',
-              700: '#7e22ce',
-              800: '#6b21a8',
-              900: '#581c87',
-              950: '#3b0764',
-            },
-            dark: {
-              bg: '#0a0910',
-              surface: '#120f1e',
-              card: '#161326',
-              border: '#282142',
-              borderHover: '#4e3b7b',
-              text: '#f4f3fa',
-              muted: '#9e97ba',
-            }
-          },
-          fontFamily: {
-            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
-            mono: ['JetBrains Mono', 'monospace'],
-          }
-        }
-      }
-    };
-  </script>
-
-  <style>
-    /* Smooth theme transitions */
-    * {
-      transition: background-color 0.2s ease, border-color 0.2s ease;
-    }
-    ::selection {
-      background-color: #9333ea;
-      color: #ffffff;
-    }
-    /* Subtle background grid pattern */
-    .bg-grid-pattern {
-      background-size: 32px 32px;
-      background-image: radial-gradient(rgba(168, 85, 247, 0.08) 1px, transparent 1px);
-    }
-    .dark .bg-grid-pattern {
-      background-image: radial-gradient(rgba(168, 85, 247, 0.12) 1px, transparent 1px);
-    }
-  </style>
+  <link rel="stylesheet" href="style.css" />
 </head>
 
-<body class="bg-gray-50 text-gray-900 dark:bg-dark-bg dark:text-dark-text font-sans antialiased selection:bg-purple-600 selection:text-white min-h-screen flex flex-col">
+<body>
 
-  <!-- Background decorative glow -->
-  <div class="fixed inset-0 pointer-events-none overflow-hidden z-0 bg-grid-pattern">
-    <div class="absolute -top-32 left-1/2 -translate-x-1/2 w-[600px] h-[350px] bg-purple-600/15 dark:bg-purple-600/20 blur-[130px] rounded-full"></div>
-    <div class="absolute top-[45%] -right-40 w-[400px] h-[400px] bg-violet-700/10 dark:bg-violet-700/15 blur-[140px] rounded-full"></div>
-  </div>
-
-  <!-- NAVIGATION BAR -->
-  <header class="sticky top-0 z-50 backdrop-blur-md bg-white/80 dark:bg-dark-bg/85 border-b border-gray-200 dark:border-dark-border">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-      
-      <!-- Brand Logo / Monogram -->
-      <a href="#" class="group flex items-center gap-2.5 font-semibold text-gray-900 dark:text-white tracking-tight">
-        <span class="w-8 h-8 rounded-lg bg-purple-600/10 dark:bg-purple-500/20 border border-purple-500/30 text-purple-600 dark:text-purple-400 font-mono text-sm font-bold flex items-center justify-center group-hover:bg-purple-600 group-hover:text-white transition-all">
-          LM
-        </span>
-        <span class="hidden sm:inline-block">Lanze Matthew</span>
+  <header>
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="nav-logo-badge">LM</span>
+        <span>Lanze Matthew</span>
       </a>
-
-      <!-- Desktop Nav Links -->
-      <nav class="hidden md:flex items-center gap-1 text-sm font-medium text-gray-600 dark:text-dark-muted">
-        <a href="#about" class="px-3 py-1.5 rounded-md hover:text-purple-600 dark:hover:text-white hover:bg-gray-100 dark:hover:bg-dark-surface transition-colors">About</a>
-        <a href="#skills" class="px-3 py-1.5 rounded-md hover:text-purple-600 dark:hover:text-white hover:bg-gray-100 dark:hover:bg-dark-surface transition-colors">Skills</a>
-        <a href="#experience" class="px-3 py-1.5 rounded-md hover:text-purple-600 dark:hover:text-white hover:bg-gray-100 dark:hover:bg-dark-surface transition-colors">Experience</a>
-        <a href="#projects" class="px-3 py-1.5 rounded-md hover:text-purple-600 dark:hover:text-white hover:bg-gray-100 dark:hover:bg-dark-surface transition-colors">Projects</a>
-        <a href="#certifications" class="px-3 py-1.5 rounded-md hover:text-purple-600 dark:hover:text-white hover:bg-gray-100 dark:hover:bg-dark-surface transition-colors">Certs</a>
-        <a href="#education" class="px-3 py-1.5 rounded-md hover:text-purple-600 dark:hover:text-white hover:bg-gray-100 dark:hover:bg-dark-surface transition-colors">Education</a>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
       </nav>
-
-      <!-- Theme Switcher & Contact Button -->
-      <div class="flex items-center gap-2 sm:gap-3">
-        <!-- Theme Toggle -->
-        <button id="theme-toggle" type="button" aria-label="Toggle Theme" class="p-2 rounded-lg text-gray-600 dark:text-dark-muted hover:bg-gray-100 dark:hover:bg-dark-surface hover:text-purple-600 dark:hover:text-purple-400 border border-transparent hover:border-gray-200 dark:hover:border-dark-border transition-all">
-          <!-- Sun Icon (shown in dark mode) -->
-          <svg id="theme-toggle-light-icon" class="hidden w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 9h-1m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
-          </svg>
-          <!-- Moon Icon (shown in light mode) -->
-          <svg id="theme-toggle-dark-icon" class="hidden w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
-          </svg>
-        </button>
-
-        <a href="#contact" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold bg-purple-600 hover:bg-purple-700 text-white shadow-sm shadow-purple-600/30 transition-all">
-          <span>Get in Touch</span>
-          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
-          </svg>
-        </a>
-      </div>
-
+      <button id="dark-mode-toggle" onclick="toggleDarkMode()">(｡•̀ᴗ-)✧ Light</button>
     </div>
   </header>
 
-  <!-- MAIN CONTENT CONTAINER -->
-  <main class="relative z-10 flex-grow max-w-5xl mx-auto px-4 sm:px-6 w-full py-10 sm:py-16 space-y-20">
+  <main>
 
-    <!-- HERO SECTION -->
-    <section id="about" class="pt-4 sm:pt-6">
-      <div class="flex flex-col-reverse md:flex-row items-start md:items-center justify-between gap-8 md:gap-12">
-        
-        <!-- Left: Text & Bio -->
-        <div class="flex-1 space-y-5">
-          <!-- Status Pill -->
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-mono font-medium bg-purple-500/10 text-purple-700 dark:text-purple-300 border border-purple-500/20">
-            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-            HTSA @ PUP • Manila, PH
+    <section id="home">
+      <div class="container">
+        <div class="hero-inner">
+
+          <div class="hero-photo-wrap">
+            <div class="hero-photo-frame">
+              <img src="picture.jpg" alt="Lanze Matthew C. Jallorina profile photo" />
+            </div>
+            <span class="hero-badge">PUP · BSIT</span>
           </div>
 
-          <!-- Name & Role -->
-          <div class="space-y-1.5">
-            <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-gray-900 dark:text-white">
-              Lanze Matthew <span class="text-purple-600 dark:text-purple-400">Jallorina</span>
+          <div class="hero-text">
+            <div class="status-pill">
+              <span class="status-dot"></span>
+              HTSA @ PUP · Manila, PH
+            </div>
+
+            <p class="hero-welcome">Welcome to My Portfolio Website!</p>
+
+            <h1 class="hero-name">
+              Lanze Matthew<br />
+              <span>C. Jallorina</span>
             </h1>
-            <p class="text-base sm:text-lg font-medium text-gray-600 dark:text-dark-muted">
-              Highly Technical Student Assistant & BSIT Student
+
+            <p class="hero-role">Highly Technical Student Assistant &amp; BSIT Student</p>
+
+            <p class="hero-bio">
+              Hello! I am Lanze Matthew C. Jallorina, an aspiring web developer and
+              3rd-year BSIT student at the Polytechnic University of the Philippines.
+              I build Python automation tools, web applications with clean interfaces,
+              and I love turning complex workflows into simple solutions.
             </p>
-          </div>
 
-          <!-- Tagline quote -->
-          <blockquote class="border-l-2 border-purple-500/60 pl-3.5 italic text-gray-700 dark:text-purple-200/90 text-sm sm:text-base font-light">
-            “Simplicity is the hardest part.”
-          </blockquote>
+            <blockquote class="hero-quote">
+              "Simplicity is the hardest part."
+            </blockquote>
 
-          <!-- Bio -->
-          <p class="text-sm sm:text-base text-gray-600 dark:text-gray-300 leading-relaxed max-w-2xl">
-            3rd-year BSIT student and Highly Technical Student Assistant at the 
-            <strong class="font-semibold text-gray-900 dark:text-white">Polytechnic University of the Philippines</strong>. 
-            I build practical Python scripts, automate repetitive spreadsheet and file tasks, and develop web apps with clean interfaces.
-          </p>
-
-          <!-- Quick Actions & Social Links -->
-          <div class="flex flex-wrap items-center gap-3 pt-2">
-            <!-- Copy Email Button -->
-            <button id="copy-email-btn" onclick="copyEmail()" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg text-xs sm:text-sm font-medium bg-gray-100 hover:bg-gray-200 dark:bg-dark-surface dark:hover:bg-dark-card border border-gray-200 dark:border-dark-border text-gray-800 dark:text-gray-200 transition-all">
-              <svg class="w-4 h-4 text-purple-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3" />
-              </svg>
-              <span id="copy-email-text">lnzemtt@gmail.com</span>
-            </button>
-
-            <!-- GitHub -->
-            <a href="https://github.com/lnzem" target="_blank" rel="noopener noreferrer" class="p-2.5 rounded-lg bg-gray-100 hover:bg-gray-200 dark:bg-dark-surface dark:hover:bg-dark-card border border-gray-200 dark:border-dark-border text-gray-700 dark:text-gray-300 hover:text-purple-600 dark:hover:text-purple-400 transition-colors" title="GitHub">
-              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
-                <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
-              </svg>
-            </a>
-
-            <!-- LinkedIn -->
-            <a href="https://www.linkedin.com/in/lnzem" target="_blank" rel="noopener noreferrer" class="p-2.5 rounded-lg bg-gray-100 hover:bg-gray-200 dark:bg-dark-surface dark:hover:bg-dark-card border border-gray-200 dark:border-dark-border text-gray-700 dark:text-gray-300 hover:text-purple-600 dark:hover:text-purple-400 transition-colors" title="LinkedIn">
-              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
-                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
-              </svg>
-            </a>
-
-            <!-- Instagram -->
-            <a href="https://www.instagram.com/lnze.mtt" target="_blank" rel="noopener noreferrer" class="p-2.5 rounded-lg bg-gray-100 hover:bg-gray-200 dark:bg-dark-surface dark:hover:bg-dark-card border border-gray-200 dark:border-dark-border text-gray-700 dark:text-gray-300 hover:text-purple-600 dark:hover:text-purple-400 transition-colors" title="Instagram">
-              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
-                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
-              </svg>
-            </a>
-
-            <!-- Facebook -->
-            <a href="https://www.facebook.com/lnze.mtt" target="_blank" rel="noopener noreferrer" class="p-2.5 rounded-lg bg-gray-100 hover:bg-gray-200 dark:bg-dark-surface dark:hover:bg-dark-card border border-gray-200 dark:border-dark-border text-gray-700 dark:text-gray-300 hover:text-purple-600 dark:hover:text-purple-400 transition-colors" title="Facebook">
-              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
-                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
-              </svg>
-            </a>
-          </div>
-
-        </div>
-
-        <!-- Right: Full Pose Profile Card with subtle purple halo -->
-        <div class="relative shrink-0 mx-auto md:mx-0 w-56 sm:w-64 md:w-72">
-          <div class="relative w-full aspect-[3/4] rounded-2xl overflow-hidden p-1 bg-gradient-to-tr from-purple-600/50 via-purple-400/20 to-transparent shadow-2xl shadow-purple-950/25">
-            <div class="w-full h-full rounded-[14px] overflow-hidden bg-gray-200 dark:bg-dark-surface">
-              <img 
-                src="picture.jpg" 
-                alt="Lanze Matthew C. Jallorina - Highly Technical Student Assistant" 
-                class="w-full h-full object-cover object-center hover:scale-[1.02] transition-transform duration-300"
-                loading="eager"
-              />
+            <div style="display:flex; flex-wrap:wrap; gap:0.6rem;">
+              <a href="#contact"
+                 style="display:inline-flex; align-items:center; gap:6px;
+                        padding:0.5rem 1.1rem; border-radius:8px;
+                        background:var(--primary); color:#fff;
+                        font-weight:700; font-size:0.88rem;
+                        transition:background .25s;">
+                Get in Touch →
+              </a>
+              <a href="#gallery"
+                 style="display:inline-flex; align-items:center; gap:6px;
+                        padding:0.5rem 1.1rem; border-radius:8px;
+                        background:var(--surface); color:var(--primary-light);
+                        border:1px solid var(--border);
+                        font-weight:600; font-size:0.88rem;
+                        transition:background .25s;">
+                View My Work
+              </a>
             </div>
           </div>
-          <!-- Small corner badge -->
-          <div class="absolute -bottom-2.5 right-3 px-3 py-1 rounded-md bg-white dark:bg-dark-card border border-purple-500/30 text-xs font-mono font-semibold text-purple-600 dark:text-purple-300 shadow-lg">
-            PUP BSIT
-          </div>
-        </div>
 
+        </div>
       </div>
     </section>
 
 
-    <!-- TECH SPECIALIZATION & SKILLS SECTION -->
-    <section id="skills" class="space-y-6">
-      <div class="space-y-1">
-        <h2 class="text-xs font-mono uppercase tracking-wider text-purple-600 dark:text-purple-400 font-semibold">Skills</h2>
-        <h3 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-white">What I Work With</h3>
-      </div>
+    <section id="about">
+      <div class="container">
+        <span class="section-label">About Me</span>
+        <h2 class="section-title">Who I Am</h2>
+        <p class="section-desc">
+          A quick look at my personal background, education, interests, and goals.
+        </p>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-        
-        <!-- Focus Area -->
-        <div class="p-5 rounded-xl bg-white dark:bg-dark-surface border border-gray-200 dark:border-dark-border hover:border-purple-500/40 transition-all space-y-3">
-          <div class="flex items-center gap-2 text-purple-600 dark:text-purple-400 font-semibold text-sm">
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-            </svg>
-            <span>Focus Areas</span>
-          </div>
-          <div class="flex flex-wrap gap-2">
-            <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-purple-50 dark:bg-purple-950/40 text-purple-700 dark:text-purple-300 border border-purple-200 dark:border-purple-800/40">Information Systems</span>
-            <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-purple-50 dark:bg-purple-950/40 text-purple-700 dark:text-purple-300 border border-purple-200 dark:border-purple-800/40">Automation & AI</span>
-            <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-purple-50 dark:bg-purple-950/40 text-purple-700 dark:text-purple-300 border border-purple-200 dark:border-purple-800/40">UI/UX Design</span>
-            <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-purple-50 dark:bg-purple-950/40 text-purple-700 dark:text-purple-300 border border-purple-200 dark:border-purple-800/40">Data Validation</span>
-          </div>
-        </div>
+        <div class="about-grid">
 
-        <!-- Programming Languages -->
-        <div class="p-5 rounded-xl bg-white dark:bg-dark-surface border border-gray-200 dark:border-dark-border hover:border-purple-500/40 transition-all space-y-3">
-          <div class="flex items-center gap-2 text-purple-600 dark:text-purple-400 font-semibold text-sm">
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
-            </svg>
-            <span>Programming Languages</span>
-          </div>
-          <div class="flex flex-wrap gap-2 font-mono">
-            <span class="px-2.5 py-1 text-xs rounded-md bg-gray-100 dark:bg-dark-card border border-gray-200 dark:border-dark-border text-gray-800 dark:text-gray-200 font-medium">Python</span>
-            <span class="px-2.5 py-1 text-xs rounded-md bg-gray-100 dark:bg-dark-card border border-gray-200 dark:border-dark-border text-gray-800 dark:text-gray-200 font-medium">JavaScript</span>
-            <span class="px-2.5 py-1 text-xs rounded-md bg-gray-100 dark:bg-dark-card border border-gray-200 dark:border-dark-border text-gray-800 dark:text-gray-200 font-medium">PHP</span>
-            <span class="px-2.5 py-1 text-xs rounded-md bg-gray-100 dark:bg-dark-card border border-gray-200 dark:border-dark-border text-gray-800 dark:text-gray-200 font-medium">Java</span>
-            <span class="px-2.5 py-1 text-xs rounded-md bg-gray-100 dark:bg-dark-card border border-gray-200 dark:border-dark-border text-gray-800 dark:text-gray-200 font-medium">C</span>
-            <span class="px-2.5 py-1 text-xs rounded-md bg-gray-100 dark:bg-dark-card border border-gray-200 dark:border-dark-border text-gray-800 dark:text-gray-200 font-medium">C++</span>
-            <span class="px-2.5 py-1 text-xs rounded-md bg-gray-100 dark:bg-dark-card border border-gray-200 dark:border-dark-border text-gray-800 dark:text-gray-200 font-medium">SQL</span>
-          </div>
-        </div>
-
-        <!-- Frameworks & Web -->
-        <div class="p-5 rounded-xl bg-white dark:bg-dark-surface border border-gray-200 dark:border-dark-border hover:border-purple-500/40 transition-all space-y-3">
-          <div class="flex items-center gap-2 text-purple-600 dark:text-purple-400 font-semibold text-sm">
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
-            </svg>
-            <span>Frameworks & Libraries</span>
-          </div>
-          <div class="flex flex-wrap gap-2 font-mono">
-            <span class="px-2.5 py-1 text-xs rounded-md bg-gray-100 dark:bg-dark-card border border-gray-200 dark:border-dark-border text-gray-800 dark:text-gray-200 font-medium">Next.js</span>
-            <span class="px-2.5 py-1 text-xs rounded-md bg-gray-100 dark:bg-dark-card border border-gray-200 dark:border-dark-border text-gray-800 dark:text-gray-200 font-medium">React</span>
-            <span class="px-2.5 py-1 text-xs rounded-md bg-gray-100 dark:bg-dark-card border border-gray-200 dark:border-dark-border text-gray-800 dark:text-gray-200 font-medium">Astro</span>
-            <span class="px-2.5 py-1 text-xs rounded-md bg-gray-100 dark:bg-dark-card border border-gray-200 dark:border-dark-border text-gray-800 dark:text-gray-200 font-medium">Laravel</span>
-            <span class="px-2.5 py-1 text-xs rounded-md bg-gray-100 dark:bg-dark-card border border-gray-200 dark:border-dark-border text-gray-800 dark:text-gray-200 font-medium">Tailwind CSS</span>
-          </div>
-        </div>
-
-        <!-- Infrastructure & Cloud Tools -->
-        <div class="p-5 rounded-xl bg-white dark:bg-dark-surface border border-gray-200 dark:border-dark-border hover:border-purple-500/40 transition-all space-y-3">
-          <div class="flex items-center gap-2 text-purple-600 dark:text-purple-400 font-semibold text-sm">
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4" />
-            </svg>
-            <span>Tools & Databases</span>
-          </div>
-          <div class="flex flex-wrap gap-2 font-mono">
-            <span class="px-2.5 py-1 text-xs rounded-md bg-gray-100 dark:bg-dark-card border border-gray-200 dark:border-dark-border text-gray-800 dark:text-gray-200 font-medium">MySQL</span>
-            <span class="px-2.5 py-1 text-xs rounded-md bg-gray-100 dark:bg-dark-card border border-gray-200 dark:border-dark-border text-gray-800 dark:text-gray-200 font-medium">Google Drive API</span>
-            <span class="px-2.5 py-1 text-xs rounded-md bg-gray-100 dark:bg-dark-card border border-gray-200 dark:border-dark-border text-gray-800 dark:text-gray-200 font-medium">Google Sheets API</span>
-            <span class="px-2.5 py-1 text-xs rounded-md bg-gray-100 dark:bg-dark-card border border-gray-200 dark:border-dark-border text-gray-800 dark:text-gray-200 font-medium">Git & GitHub</span>
-            <span class="px-2.5 py-1 text-xs rounded-md bg-gray-100 dark:bg-dark-card border border-gray-200 dark:border-dark-border text-gray-800 dark:text-gray-200 font-medium">Linux</span>
-            <span class="px-2.5 py-1 text-xs rounded-md bg-gray-100 dark:bg-dark-card border border-gray-200 dark:border-dark-border text-gray-800 dark:text-gray-200 font-medium">Vercel</span>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-
-    <!-- WORK EXPERIENCE SECTION -->
-    <section id="experience" class="space-y-6">
-      <div class="space-y-1">
-        <h2 class="text-xs font-mono uppercase tracking-wider text-purple-600 dark:text-purple-400 font-semibold">Experience</h2>
-        <h3 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-white">Where I've Worked</h3>
-      </div>
-
-      <div class="relative pl-6 border-l-2 border-purple-500/30 dark:border-purple-500/20 space-y-8">
-        
-        <!-- Experience Item -->
-        <div class="relative group">
-          <!-- Bullet dot -->
-          <div class="absolute -left-[31px] top-1.5 w-3.5 h-3.5 rounded-full bg-purple-600 border-4 border-white dark:border-dark-bg group-hover:scale-125 transition-transform"></div>
-          
-          <div class="p-6 rounded-xl bg-white dark:bg-dark-surface border border-gray-200 dark:border-dark-border hover:border-purple-500/40 transition-all space-y-3">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
-              <div>
-                <h4 class="text-lg font-bold text-gray-900 dark:text-white">Highly Technical Student Assistant (HTSA)</h4>
-                <p class="text-sm font-medium text-purple-600 dark:text-purple-400">Polytechnic University of the Philippines (PUP)</p>
-              </div>
-              <span class="inline-flex self-start sm:self-center px-2.5 py-1 rounded text-xs font-mono bg-purple-500/10 text-purple-700 dark:text-purple-300 border border-purple-500/20">
-                Present
-              </span>
-            </div>
-
-            <p class="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">
-              Writing automation scripts, handling digital records, and supporting internal IT tasks at PUP.
+          <div class="about-card">
+            <h3>Personal Background</h3>
+            <p>
+              I am Lanze Matthew C. Jallorina, born and raised in Manila, Philippines.
+              I enjoy finding elegant solutions to messy problems — whether that means
+              writing a Python script to automate repetitive spreadsheet work or designing
+              a clean, intuitive web interface from scratch.
             </p>
+            <p>
+              Outside of coding, I spend time exploring UI/UX concepts, reading about
+              emerging technologies, and helping classmates with their own technical
+              challenges. I believe technology should make everyday tasks simpler,
+              not more complicated.
+            </p>
+          </div>
 
-            <ul class="text-xs sm:text-sm text-gray-600 dark:text-gray-300 space-y-2 list-disc list-inside">
-              <li>Wrote Python scripts using Google Drive and Sheets APIs to automatically cross-check files and catch missing or duplicate records.</li>
-              <li>Built spreadsheet validation scripts to flag incorrect formats, empty required fields, and inconsistent data.</li>
-              <li>Handled batch document digitization, naming consistency, and organized cloud folder structures.</li>
-              <li>Assisted faculty and staff with IT troubleshooting and internal file workflows.</li>
+          <div class="about-card">
+            <h3>Educational Background</h3>
+            <ul>
+              <li>
+                <strong>Bachelor of Science in Information Technology (BSIT)</strong><br />
+                Polytechnic University of the Philippines — 3rd Year (Ongoing)
+              </li>
+              <li style="margin-top:0.75rem;">
+                <strong>Senior High School</strong><br />
+                STEM track, with a focus on computer science foundations
+              </li>
+              <li style="margin-top:0.75rem;">
+                <strong>Cisco Networking Basics</strong> — Cisco Networking Academy
+              </li>
+              <li style="margin-top:0.75rem;">
+                <strong>IBM CC0101EN — Introduction to Cloud Computing</strong> — IBM / Cognitive Class
+              </li>
             </ul>
           </div>
-        </div>
 
+          <div class="about-card">
+            <h3>Hobbies &amp; Interests</h3>
+            <ul>
+              <li>(⌐■_■) Building web apps and automation tools</li>
+              <li>(｡•̀ᴗ-)✧ Exploring UI/UX design principles</li>
+              <li>(´｡• ᵕ •｡`) Reading tech documentation and dev blogs</li>
+              <li>(づ｡◕‿‿◕｡)づ Helping classmates debug their code</li>
+              <li>(・∀・) Networking and cloud computing concepts</li>
+              <li>(＾▽＾) Casual gaming and digital art</li>
+            </ul>
+          </div>
+
+          <div class="about-card">
+            <h3>Goals &amp; Ambitions</h3>
+            <ol>
+              <li>Graduate with a BSIT degree from PUP with honors</li>
+              <li>Land a full-time role as a software engineer or web developer</li>
+              <li>Build and launch a productivity tool used by real people</li>
+              <li>Deepen expertise in AI-assisted development workflows</li>
+              <li>Contribute to open-source projects that benefit students</li>
+            </ol>
+          </div>
+
+        </div>
       </div>
     </section>
 
 
-    <!-- PROJECTS SECTION (No Public Repo) -->
-    <section id="projects" class="space-y-6">
-      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
-        <div class="space-y-1">
-          <h2 class="text-xs font-mono uppercase tracking-wider text-purple-600 dark:text-purple-400 font-semibold">Projects</h2>
-          <h3 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-white">Featured Work</h3>
-        </div>
-        <span class="text-xs font-mono text-gray-500 dark:text-dark-muted">Internal tools & scripts</span>
-      </div>
+    <section id="skills">
+      <div class="container">
+        <span class="section-label">Skills</span>
+        <h2 class="section-title">What I Work With</h2>
+        <p class="section-desc">
+          A breakdown of the technical and soft skills I have developed through study and practice.
+        </p>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="skills-grid">
 
-        <!-- Project 1 -->
-        <div class="p-6 rounded-xl bg-white dark:bg-dark-surface border border-gray-200 dark:border-dark-border hover:border-purple-500/50 hover:shadow-lg hover:shadow-purple-950/10 transition-all flex flex-col justify-between space-y-4">
-          <div class="space-y-3">
-            <div class="flex items-center justify-between">
-              <span class="text-xs font-mono px-2 py-0.5 rounded bg-purple-500/10 text-purple-600 dark:text-purple-400 border border-purple-500/20">Google Workspace</span>
-              <span class="text-[11px] font-mono text-gray-400">Automation</span>
+          <div class="skills-card">
+            <h3>Technical Skills</h3>
+
+            <div class="skill-bar-row">
+              <div class="skill-bar-label"><span>HTML</span><span>90%</span></div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" style="width:90%"></div>
+              </div>
             </div>
-            <h4 class="text-base font-bold text-gray-900 dark:text-white group-hover:text-purple-400 transition-colors">
-              Google Drive & Sheets Cross-Checker
-            </h4>
-            <p class="text-xs sm:text-sm text-gray-600 dark:text-gray-300 leading-relaxed">
-              A Python tool using Google Drive and Sheets APIs to match cloud folders against master spreadsheets. Automatically catches missing files, duplicate uploads, and misplaced documents.
-            </p>
-          </div>
-          <div class="flex flex-wrap gap-1.5 pt-2 border-t border-gray-100 dark:border-dark-border/60">
-            <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-gray-100 dark:bg-dark-card text-gray-700 dark:text-gray-300">Python</span>
-            <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-gray-100 dark:bg-dark-card text-gray-700 dark:text-gray-300">Google Drive API</span>
-            <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-gray-100 dark:bg-dark-card text-gray-700 dark:text-gray-300">Google Sheets API</span>
-            <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-gray-100 dark:bg-dark-card text-gray-700 dark:text-gray-300">Automation</span>
-          </div>
-        </div>
 
-        <!-- Project 2 -->
-        <div class="p-6 rounded-xl bg-white dark:bg-dark-surface border border-gray-200 dark:border-dark-border hover:border-purple-500/50 hover:shadow-lg hover:shadow-purple-950/10 transition-all flex flex-col justify-between space-y-4">
-          <div class="space-y-3">
-            <div class="flex items-center justify-between">
-              <span class="text-xs font-mono px-2 py-0.5 rounded bg-purple-500/10 text-purple-600 dark:text-purple-400 border border-purple-500/20">Spreadsheets</span>
-              <span class="text-[11px] font-mono text-gray-400">Validation</span>
+            <div class="skill-bar-row">
+              <div class="skill-bar-label"><span>CSS</span><span>85%</span></div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" style="width:85%"></div>
+              </div>
             </div>
-            <h4 class="text-base font-bold text-gray-900 dark:text-white">
-              Sheet Validator
-            </h4>
-            <p class="text-xs sm:text-sm text-gray-600 dark:text-gray-300 leading-relaxed">
-              A Python script that validates large batches of spreadsheet records before they are saved. Checks for missing columns, incorrect data types, and invalid student entries.
-            </p>
-          </div>
-          <div class="flex flex-wrap gap-1.5 pt-2 border-t border-gray-100 dark:border-dark-border/60">
-            <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-gray-100 dark:bg-dark-card text-gray-700 dark:text-gray-300">Python</span>
-            <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-gray-100 dark:bg-dark-card text-gray-700 dark:text-gray-300">Data Checking</span>
-            <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-gray-100 dark:bg-dark-card text-gray-700 dark:text-gray-300">Spreadsheets</span>
-          </div>
-        </div>
 
-        <!-- Project 3 -->
-        <div class="p-6 rounded-xl bg-white dark:bg-dark-surface border border-gray-200 dark:border-dark-border hover:border-purple-500/50 hover:shadow-lg hover:shadow-purple-950/10 transition-all flex flex-col justify-between space-y-4">
-          <div class="space-y-3">
-            <div class="flex items-center justify-between">
-              <span class="text-xs font-mono px-2 py-0.5 rounded bg-purple-500/10 text-purple-600 dark:text-purple-400 border border-purple-500/20">Cloud Storage</span>
-              <span class="text-[11px] font-mono text-gray-400">Audit</span>
+            <div class="skill-bar-row">
+              <div class="skill-bar-label"><span>JavaScript</span><span>75%</span></div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" style="width:75%"></div>
+              </div>
             </div>
-            <h4 class="text-base font-bold text-gray-900 dark:text-white">
-              Google Drive Validator
-            </h4>
-            <p class="text-xs sm:text-sm text-gray-600 dark:text-gray-300 leading-relaxed">
-              Traverses departmental Google Drive folders to check if subfolders and files follow correct naming conventions and are placed in the right directory without getting misplaced.
-            </p>
-          </div>
-          <div class="flex flex-wrap gap-1.5 pt-2 border-t border-gray-100 dark:border-dark-border/60">
-            <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-gray-100 dark:bg-dark-card text-gray-700 dark:text-gray-300">Python</span>
-            <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-gray-100 dark:bg-dark-card text-gray-700 dark:text-gray-300">Google Drive API</span>
-            <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-gray-100 dark:bg-dark-card text-gray-700 dark:text-gray-300">Organization</span>
-          </div>
-        </div>
 
-        <!-- Project 4 -->
-        <div class="p-6 rounded-xl bg-white dark:bg-dark-surface border border-gray-200 dark:border-dark-border hover:border-purple-500/50 hover:shadow-lg hover:shadow-purple-950/10 transition-all flex flex-col justify-between space-y-4">
-          <div class="space-y-3">
-            <div class="flex items-center justify-between">
-              <span class="text-xs font-mono px-2 py-0.5 rounded bg-purple-500/10 text-purple-600 dark:text-purple-400 border border-purple-500/20">Digitization</span>
-              <span class="text-[11px] font-mono text-gray-400">Workflow</span>
+            <div class="skill-bar-row">
+              <div class="skill-bar-label"><span>Python</span><span>80%</span></div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" style="width:80%"></div>
+              </div>
             </div>
-            <h4 class="text-base font-bold text-gray-900 dark:text-white">
-              Automatic Digitization of Files
-            </h4>
-            <p class="text-xs sm:text-sm text-gray-600 dark:text-gray-300 leading-relaxed">
-              Helps convert paper documents into organized digital files. Standardizes file naming, organizes batch scans, and syncs them directly into the appropriate Google Drive directories.
-            </p>
-          </div>
-          <div class="flex flex-wrap gap-1.5 pt-2 border-t border-gray-100 dark:border-dark-border/60">
-            <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-gray-100 dark:bg-dark-card text-gray-700 dark:text-gray-300">Python</span>
-            <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-gray-100 dark:bg-dark-card text-gray-700 dark:text-gray-300">Batch Processing</span>
-            <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-gray-100 dark:bg-dark-card text-gray-700 dark:text-gray-300">File Organization</span>
-          </div>
-        </div>
 
-      </div>
-    </section>
-
-
-    <!-- CERTIFICATIONS SECTION -->
-    <section id="certifications" class="space-y-6">
-      <div class="space-y-1">
-        <h2 class="text-xs font-mono uppercase tracking-wider text-purple-600 dark:text-purple-400 font-semibold">Certifications</h2>
-        <h3 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-white">Courses & Credentials</h3>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-        
-        <!-- Cert 1: IBM Cloud -->
-        <div class="p-6 rounded-xl bg-white dark:bg-dark-surface border border-gray-200 dark:border-dark-border hover:border-purple-500/50 transition-all flex flex-col justify-between space-y-4">
-          <div class="space-y-2.5">
-            <div class="flex items-center justify-between">
-              <span class="text-xs font-mono font-medium px-2.5 py-0.5 rounded bg-blue-500/10 text-blue-600 dark:text-blue-400 border border-blue-500/20">
-                IBM • Cognitive Class
-              </span>
-              <span class="text-xs font-mono text-gray-400">CC0101EN</span>
+            <div class="skill-bar-row">
+              <div class="skill-bar-label"><span>PHP / Laravel</span><span>60%</span></div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" style="width:60%"></div>
+              </div>
             </div>
-            <h4 class="text-lg font-bold text-gray-900 dark:text-white">
-              Introduction to Cloud
-            </h4>
-            <p class="text-xs sm:text-sm text-gray-600 dark:text-gray-300 leading-relaxed">
-              Completed the foundational course covering cloud architecture, service delivery models (IaaS, PaaS, SaaS), cloud security, and infrastructure basics.
-            </p>
-          </div>
 
-          <div class="pt-3 border-t border-gray-100 dark:border-dark-border/60 flex items-center justify-between">
-            <span class="text-xs font-mono text-emerald-600 dark:text-emerald-400 flex items-center gap-1.5">
-              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" /></svg>
-              Passed
-            </span>
-            <a 
-              href="certificate-ibm-cloud.pdf" 
-              target="_blank" 
-              rel="noopener noreferrer" 
-              class="inline-flex items-center gap-1.5 text-xs font-semibold text-purple-600 dark:text-purple-400 hover:text-purple-700 dark:hover:text-purple-300 hover:underline"
-            >
-              <span>View PDF</span>
-              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
-            </a>
-          </div>
-        </div>
-
-        <!-- Cert 2: Cisco Networking Basics -->
-        <div class="p-6 rounded-xl bg-white dark:bg-dark-surface border border-gray-200 dark:border-dark-border hover:border-purple-500/50 transition-all flex flex-col justify-between space-y-4">
-          <div class="space-y-2.5">
-            <div class="flex items-center justify-between">
-              <span class="text-xs font-mono font-medium px-2.5 py-0.5 rounded bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20">
-                Cisco Networking Academy
-              </span>
-              <span class="text-xs font-mono text-gray-400">Networking</span>
+            <div class="skill-bar-row">
+              <div class="skill-bar-label"><span>SQL / MySQL</span><span>70%</span></div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" style="width:70%"></div>
+              </div>
             </div>
-            <h4 class="text-lg font-bold text-gray-900 dark:text-white">
-              Networking Basics
-            </h4>
-            <p class="text-xs sm:text-sm text-gray-600 dark:text-gray-300 leading-relaxed">
-              Completed the Cisco Academy course covering foundational networking protocols, IP addressing, subnetting, Ethernet, and router/switch concepts.
-            </p>
           </div>
 
-          <div class="pt-3 border-t border-gray-100 dark:border-dark-border/60 flex items-center justify-between">
-            <span class="text-xs font-mono text-emerald-600 dark:text-emerald-400 flex items-center gap-1.5">
-              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" /></svg>
-              Completed
-            </span>
-            <a 
-              href="certificate-cisco-networking.pdf" 
-              target="_blank" 
-              rel="noopener noreferrer" 
-              class="inline-flex items-center gap-1.5 text-xs font-semibold text-purple-600 dark:text-purple-400 hover:text-purple-700 dark:hover:text-purple-300 hover:underline"
-            >
-              <span>View PDF</span>
-              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
-            </a>
+          <div class="skills-card">
+            <h3>Soft Skills</h3>
+            <ul style="list-style:none; padding:0; display:flex; flex-direction:column; gap:0.65rem;">
+              <li style="display:flex; align-items:center; gap:0.6rem; font-size:0.88rem; color:var(--muted);">
+                <span style="color:var(--primary-light); font-size:1rem;">✓</span>
+                Problem Solving &amp; Analytical Thinking
+              </li>
+              <li style="display:flex; align-items:center; gap:0.6rem; font-size:0.88rem; color:var(--muted);">
+                <span style="color:var(--primary-light); font-size:1rem;">✓</span>
+                Written &amp; Verbal Communication
+              </li>
+              <li style="display:flex; align-items:center; gap:0.6rem; font-size:0.88rem; color:var(--muted);">
+                <span style="color:var(--primary-light); font-size:1rem;">✓</span>
+                Time Management &amp; Organization
+              </li>
+              <li style="display:flex; align-items:center; gap:0.6rem; font-size:0.88rem; color:var(--muted);">
+                <span style="color:var(--primary-light); font-size:1rem;">✓</span>
+                Team Collaboration
+              </li>
+              <li style="display:flex; align-items:center; gap:0.6rem; font-size:0.88rem; color:var(--muted);">
+                <span style="color:var(--primary-light); font-size:1rem;">✓</span>
+                Attention to Detail
+              </li>
+              <li style="display:flex; align-items:center; gap:0.6rem; font-size:0.88rem; color:var(--muted);">
+                <span style="color:var(--primary-light); font-size:1rem;">✓</span>
+                Adaptability &amp; Fast Learning
+              </li>
+              <li style="display:flex; align-items:center; gap:0.6rem; font-size:0.88rem; color:var(--muted);">
+                <span style="color:var(--primary-light); font-size:1rem;">✓</span>
+                Initiative &amp; Self-Motivation
+              </li>
+            </ul>
           </div>
+
+          <div class="skills-card" style="grid-column: 1 / -1;">
+            <h3>Skill Overview Table</h3>
+            <table class="skills-table">
+              <thead>
+                <tr>
+                  <th>Skill</th>
+                  <th>Category</th>
+                  <th>Level</th>
+                  <th>Years of Use</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>HTML5</td>
+                  <td>Web Development</td>
+                  <td><span class="level-badge advanced">Advanced</span></td>
+                  <td>3 years</td>
+                </tr>
+                <tr>
+                  <td>CSS3</td>
+                  <td>Web Development</td>
+                  <td><span class="level-badge advanced">Advanced</span></td>
+                  <td>3 years</td>
+                </tr>
+                <tr>
+                  <td>JavaScript</td>
+                  <td>Web Development</td>
+                  <td><span class="level-badge intermediate">Intermediate</span></td>
+                  <td>2 years</td>
+                </tr>
+                <tr>
+                  <td>Python</td>
+                  <td>Scripting / Automation</td>
+                  <td><span class="level-badge intermediate">Intermediate</span></td>
+                  <td>2 years</td>
+                </tr>
+                <tr>
+                  <td>PHP / Laravel</td>
+                  <td>Backend</td>
+                  <td><span class="level-badge beginner">Beginner</span></td>
+                  <td>1 year</td>
+                </tr>
+                <tr>
+                  <td>MySQL</td>
+                  <td>Database</td>
+                  <td><span class="level-badge intermediate">Intermediate</span></td>
+                  <td>2 years</td>
+                </tr>
+                <tr>
+                  <td>Git &amp; GitHub</td>
+                  <td>Version Control</td>
+                  <td><span class="level-badge intermediate">Intermediate</span></td>
+                  <td>2 years</td>
+                </tr>
+                <tr>
+                  <td>Communication Skills</td>
+                  <td>Soft Skill</td>
+                  <td><span class="level-badge advanced">Advanced</span></td>
+                  <td>Ongoing</td>
+                </tr>
+                <tr>
+                  <td>Problem Solving</td>
+                  <td>Soft Skill</td>
+                  <td><span class="level-badge advanced">Advanced</span></td>
+                  <td>Ongoing</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
         </div>
-
       </div>
     </section>
 
 
-    <!-- EDUCATION SECTION -->
-    <section id="education" class="space-y-6">
-      <div class="space-y-1">
-        <h2 class="text-xs font-mono uppercase tracking-wider text-purple-600 dark:text-purple-400 font-semibold">Academic Background</h2>
-        <h3 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-white">Education</h3>
-      </div>
+    <section id="gallery">
+      <div class="container">
+        <span class="section-label">Projects &amp; Gallery</span>
+        <h2 class="section-title">Featured Work</h2>
+        <p class="section-desc">
+          A showcase of projects, certificates, and outputs from my academic and professional journey.
+        </p>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-        
-        <!-- College -->
-        <div class="p-6 rounded-xl bg-white dark:bg-dark-surface border border-gray-200 dark:border-dark-border hover:border-purple-500/40 transition-all space-y-2">
-          <div class="flex items-center justify-between">
-            <span class="text-xs font-mono px-2 py-0.5 rounded bg-purple-500/10 text-purple-600 dark:text-purple-400 border border-purple-500/20">Undergraduate</span>
-            <span class="text-xs font-mono text-gray-500 dark:text-dark-muted">3rd Year</span>
+        <div class="gallery-grid">
+
+          <div class="gallery-item">
+            <div class="gallery-img-wrap">
+              <img src="picture.jpg" alt="Lanze Matthew — HTSA at PUP" />
+            </div>
+            <div class="gallery-caption">
+              <h4>Lanze Matthew C. Jallorina</h4>
+              <p>Highly Technical Student Assistant at Polytechnic University of the Philippines, Manila.</p>
+            </div>
           </div>
-          <h4 class="text-base font-bold text-gray-900 dark:text-white">Bachelor of Science in Information Technology (BSIT)</h4>
-          <p class="text-sm font-medium text-purple-600 dark:text-purple-400">Polytechnic University of the Philippines (PUP)</p>
-          <p class="text-xs text-gray-500 dark:text-gray-400 pt-1">
-            Core studies in systems analysis, software engineering, databases, networks, and advanced programming.
-          </p>
-        </div>
 
-        <!-- High School -->
-        <div class="p-6 rounded-xl bg-white dark:bg-dark-surface border border-gray-200 dark:border-dark-border hover:border-purple-500/40 transition-all space-y-2">
-          <div class="flex items-center justify-between">
-            <span class="text-xs font-mono px-2 py-0.5 rounded bg-gray-100 dark:bg-dark-card text-gray-600 dark:text-gray-400 border border-gray-200 dark:border-dark-border">Senior High School</span>
-            <span class="text-xs font-mono text-gray-500 dark:text-dark-muted">Completed</span>
+          <div class="gallery-item cert">
+            <div class="gallery-img-wrap">
+              <img src="cert-cisco.png" alt="Cisco Networking Basics Certificate — Lanze Matthew Jallorina, PUP Mabini, Feb 10 2026" />
+            </div>
+            <div class="gallery-caption">
+              <h4>Cisco Networking Basics Certificate</h4>
+              <p>Awarded by PUP Mabini / Cisco Networking Academy — covering networking protocols, IP addressing, subnetting, and router/switch concepts. Completed Feb 10, 2026.</p>
+            </div>
           </div>
-          <h4 class="text-base font-bold text-gray-900 dark:text-white">STEM Strand</h4>
-          <p class="text-sm font-medium text-purple-600 dark:text-purple-400">APEC Schools</p>
-          <p class="text-xs text-gray-500 dark:text-gray-400 pt-1">
-            Science, Technology, Engineering, and Mathematics with emphasis on analytical problem-solving and IT fundamentals.
-          </p>
-        </div>
 
+          <div class="gallery-item cert">
+            <div class="gallery-img-wrap">
+              <img src="cert-ibm.png" alt="IBM CC0101EN Introduction to Cloud Certificate — Lanze Matthew Jallorina, Cognitive Class, Oct 20 2026" />
+            </div>
+            <div class="gallery-caption">
+              <h4>IBM CC0101EN — Introduction to Cloud</h4>
+              <p>Issued by IBM / Cognitive Class on Oct 20, 2026 — covering cloud service models, deployment types, and cloud economics. Verified at cognitiveclass.ai.</p>
+            </div>
+          </div>
+
+          <div class="gallery-item cert">
+            <div class="gallery-img-wrap">
+              <img src="cert-workato.png" alt="Workato Foundations Level 2 Certificate — Lanze Matthew Jallorina, Workato Academy, Nov 15 2026" />
+            </div>
+            <div class="gallery-caption">
+              <h4>Workato Foundations Level 2</h4>
+              <p>Certificate of Completion from Workato Academy — covering iPaaS, data orchestration, API management, business process automation, and AI/agentic orchestration. Awarded Nov 15, 2026.</p>
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="gallery-img-wrap">
+              <div class="placeholder-img">
+                <span class="icon">(•̀ᴗ•́)و</span>
+                <span>Data Validation Tool</span>
+                <span style="font-size:0.68rem; opacity:0.7;">Project</span>
+              </div>
+            </div>
+            <div class="gallery-caption">
+              <h4>Spreadsheet Validator</h4>
+              <p>Automated spreadsheet validator that flags incorrect formats, missing required fields, and inconsistent data entries.</p>
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="gallery-img-wrap">
+              <div class="placeholder-img">
+                <span class="icon">(｡•̀ᴗ-)✧</span>
+                <span>Portfolio Website</span>
+                <span style="font-size:0.68rem; opacity:0.7;">Web Project</span>
+              </div>
+            </div>
+            <div class="gallery-caption">
+              <h4>This Portfolio Website</h4>
+              <p>Personal portfolio built with plain HTML, CSS, and JavaScript — demonstrating layout, styling, and interactive features.</p>
+            </div>
+          </div>
+
+        </div>
       </div>
     </section>
 
 
-    <!-- CONTACT / SOCIALS SECTION -->
-    <section id="contact" class="space-y-6 pt-4">
-      <div class="p-8 sm:p-10 rounded-2xl bg-gradient-to-b from-purple-950/20 to-transparent border border-purple-500/30 text-center max-w-3xl mx-auto space-y-6">
-        
-        <div class="space-y-2">
-          <h2 class="text-xs font-mono uppercase tracking-wider text-purple-600 dark:text-purple-400 font-semibold">Contact</h2>
-          <h3 class="text-2xl sm:text-3xl font-bold tracking-tight text-gray-900 dark:text-white">Get in touch</h3>
-          <p class="text-sm text-gray-600 dark:text-gray-300 max-w-xl mx-auto">
-            Feel free to reach out for projects, questions, or just to connect.
-          </p>
+    <section id="contact">
+      <div class="container">
+        <span class="section-label">Contact</span>
+        <h2 class="section-title">Get in Touch</h2>
+        <p class="section-desc">
+          Have a project idea, a question, or just want to connect? Send me a message!
+        </p>
+
+        <div class="contact-grid">
+
+          <div class="contact-info">
+            <h3>Contact Details</h3>
+            <p>
+              I'm open to internship opportunities, freelance collaboration,
+              or simply talking about web development and technology.
+            </p>
+
+            <div class="contact-links">
+              <div class="contact-link-item">
+                <span>(´• ω •`)</span>
+                <a href="mailto:lnzemtt@gmail.com">lnzemtt@gmail.com</a>
+              </div>
+              <div class="contact-link-item">
+                <span>(•̀ᴗ•́)و</span>
+                <a href="https://github.com/lnzem" target="_blank" rel="noopener">github.com/lnzem</a>
+              </div>
+              <div class="contact-link-item">
+                <span>(⌐■_■)</span>
+                <a href="https://www.linkedin.com/in/lnzem" target="_blank" rel="noopener">linkedin.com/in/lnzem</a>
+              </div>
+              <div class="contact-link-item">
+                <span>(✿◠‿◠)</span>
+                <a href="https://www.instagram.com/lnze.mtt" target="_blank" rel="noopener">@lnze.mtt</a>
+              </div>
+              <div class="contact-link-item">
+                <span>(・ω・)</span>
+                <a href="https://www.facebook.com/lnze.mtt" target="_blank" rel="noopener">facebook.com/lnze.mtt</a>
+              </div>
+              <div class="contact-link-item">
+                <span>(｡•́‿•̀｡)</span>
+                <span>Manila, Philippines</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-card">
+            <h3>Send Me a Message</h3>
+
+            <form id="contact-form" onsubmit="handleContactSubmit(event)">
+
+              <div class="form-group">
+                <label for="contact-name">Full Name</label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="name"
+                  placeholder="e.g. Juan Dela Cruz"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="contact-email">Email Address</label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  placeholder="e.g. juan@example.com"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Message</label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  rows="5"
+                  placeholder="Write your message here..."
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn-submit">Send Message</button>
+
+            </form>
+          </div>
+
         </div>
-
-        <!-- Contact Links Grid -->
-        <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
-          <!-- Primary Email -->
-          <a href="mailto:lnzemtt@gmail.com" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg text-sm font-semibold bg-purple-600 hover:bg-purple-700 text-white shadow-lg shadow-purple-600/30 transition-all">
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>
-            <span>lnzemtt@gmail.com</span>
-          </a>
-
-          <!-- LinkedIn -->
-          <a href="https://www.linkedin.com/in/lnzem" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg text-sm font-medium bg-white dark:bg-dark-card border border-gray-200 dark:border-dark-border hover:border-purple-500/50 text-gray-800 dark:text-gray-200 hover:text-purple-600 dark:hover:text-purple-400 transition-all">
-            <span>LinkedIn</span>
-            <svg class="w-3.5 h-3.5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
-          </a>
-
-          <!-- GitHub -->
-          <a href="https://github.com/lnzem" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg text-sm font-medium bg-white dark:bg-dark-card border border-gray-200 dark:border-dark-border hover:border-purple-500/50 text-gray-800 dark:text-gray-200 hover:text-purple-600 dark:hover:text-purple-400 transition-all">
-            <span>GitHub</span>
-            <svg class="w-3.5 h-3.5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
-          </a>
-        </div>
-
-        <div class="flex items-center justify-center gap-6 pt-4 text-xs font-mono text-gray-500 dark:text-dark-muted">
-          <a href="https://www.facebook.com/lnze.mtt" target="_blank" rel="noopener noreferrer" class="hover:text-purple-600 dark:hover:text-purple-400 transition-colors">facebook.com/lnze.mtt</a>
-          <span>•</span>
-          <a href="https://www.instagram.com/lnze.mtt" target="_blank" rel="noopener noreferrer" class="hover:text-purple-600 dark:hover:text-purple-400 transition-colors">@lnze.mtt</a>
-        </div>
-
       </div>
     </section>
 
   </main>
 
-  <!-- FOOTER -->
-  <footer class="relative z-10 border-t border-gray-200 dark:border-dark-border py-8 text-xs font-mono text-gray-500 dark:text-dark-muted">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <p>© 2026 Lanze Matthew C. Jallorina</p>
-      <div>
-        <a href="#about" class="text-purple-600 dark:text-purple-400 hover:underline">Back to top ↑</a>
-      </div>
+
+  <footer>
+    <div class="container">
+      <p>
+        &copy; 2024 <span>Lanze Matthew C. Jallorina</span>.
+        Built with HTML, CSS &amp; JavaScript &mdash; PUP BSIT Student Portfolio.
+      </p>
+      <p style="margin-top:0.4rem;">
+        <a href="#home" style="color:var(--muted); font-size:0.78rem;">↑ Back to top</a>
+      </p>
     </div>
   </footer>
 
-  <!-- JAVASCRIPT: THEME TOGGLE & UTILITIES -->
-  <script>
-    // Theme Management (Dark by default, system sync & local override)
-    const themeToggleBtn = document.getElementById('theme-toggle');
-    const lightIcon = document.getElementById('theme-toggle-light-icon');
-    const darkIcon = document.getElementById('theme-toggle-dark-icon');
-
-    function applyTheme(theme) {
-      if (theme === 'dark') {
-        document.documentElement.classList.add('dark');
-        lightIcon.classList.remove('hidden');
-        darkIcon.classList.add('hidden');
-      } else {
-        document.documentElement.classList.remove('dark');
-        lightIcon.classList.add('hidden');
-        darkIcon.classList.remove('hidden');
-      }
-    }
-
-    // Initialize: check localStorage, otherwise default to dark
-    const storedTheme = localStorage.getItem('color-theme');
-    if (storedTheme) {
-      applyTheme(storedTheme);
-    } else {
-      // Default to dark as requested by user
-      applyTheme('dark');
-    }
-
-    themeToggleBtn.addEventListener('click', function() {
-      const isDark = document.documentElement.classList.contains('dark');
-      const newTheme = isDark ? 'light' : 'dark';
-      localStorage.setItem('color-theme', newTheme);
-      applyTheme(newTheme);
-    });
-
-    // 1-Click Copy Email Function
-    function copyEmail() {
-      const email = 'lnzemtt@gmail.com';
-      navigator.clipboard.writeText(email).then(() => {
-        const textSpan = document.getElementById('copy-email-text');
-        const orig = textSpan.innerText;
-        textSpan.innerText = 'Copied to clipboard!';
-        textSpan.classList.add('text-purple-600', 'dark:text-purple-400', 'font-semibold');
-        setTimeout(() => {
-          textSpan.innerText = orig;
-          textSpan.classList.remove('text-purple-600', 'dark:text-purple-400', 'font-semibold');
-        }, 2200);
-      });
-    }
-  </script>
+  <script src="script.js"></script>
 
 </body>
 </html>
